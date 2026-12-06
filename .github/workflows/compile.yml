@@ -10,6 +10,4 @@ on:
 
 jobs:
   compile:
-    uses: SlideMage/SlideMage/.github/workflows/package-compile.yml@feat/package-compile-selftest
-    with:
-      slidemage-ref: feat/package-compile-selftest
+    uses: SlideMage/SlideMage/.github/workflows/package-compile.yml@main
